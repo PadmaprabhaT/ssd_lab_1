@@ -41,3 +41,9 @@ cd build
 Compile the project using the appropriate C++ compiler.
 
 After compilation, run the generated executable from the build directory.
+
+## Usage
+
+After building the project, start the application using the generated executable.
+
+The application can be used to access student-related features such as authentication, profile management, dashboard functionality, and settings.
