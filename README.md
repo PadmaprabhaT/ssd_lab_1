@@ -47,3 +47,13 @@ After compilation, run the generated executable from the build directory.
 After building the project, start the application using the generated executable.
 
 The application can be used to access student-related features such as authentication, profile management, dashboard functionality, and settings.
+
+## Project Structure
+
+```text
+student-portal/
+├── README.md
+├── .gitignore
+├── src/
+├── include/
+└── build/
