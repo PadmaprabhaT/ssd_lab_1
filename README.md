@@ -71,3 +71,7 @@ When contributing to the project:
 ## Login
 
 The login module validates a student's username and password before granting access to the portal.
+
+## Profile
+
+Students can view their ID, name, department through the profile module.
