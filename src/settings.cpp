@@ -10,3 +10,7 @@ void displaySettings(const UserSettings& settings) {
               << (settings.darkModeEnabled ? "Enabled" : "Disabled")
               << '\n';
 }
+
+void setNotifications(UserSettings& settings, bool enabled) {
+    settings.notificationsEnabled = enabled;
+}
