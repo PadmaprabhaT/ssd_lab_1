@@ -30,3 +30,14 @@ git clone <repository-url>
 Navigate into the project directory:
 
 cd student-portal
+
+## Build Instructions
+
+Create a build directory:
+
+mkdir build
+cd build
+
+Compile the project using the appropriate C++ compiler.
+
+After compilation, run the generated executable from the build directory.
