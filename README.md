@@ -57,3 +57,13 @@ student-portal/
 ├── src/
 ├── include/
 └── build/
+
+## Contribution
+
+When contributing to the project:
+
+1. Create a separate feature branch.
+2. Make focused changes.
+3. Write descriptive commit messages.
+4. Test changes before merging.
+5. Merge the completed feature into the main branch after review.
