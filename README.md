@@ -75,3 +75,7 @@ The login module validates a student's username and password before granting acc
 ## Profile
 
 Students can view their ID, name, department through the profile module.
+
+## Dashboard
+
+The dashboard provides students with quick access to profile, course, and settings functionality.
