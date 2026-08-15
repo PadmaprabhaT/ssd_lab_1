@@ -67,3 +67,7 @@ When contributing to the project:
 3. Write descriptive commit messages.
 4. Test changes before merging.
 5. Merge the completed feature into the main branch after review.
+
+## Login
+
+The login module validates a student's username and password before granting access to the portal.
