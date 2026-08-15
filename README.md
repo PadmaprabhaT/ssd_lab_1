@@ -79,3 +79,7 @@ Students can view their ID, name, department through the profile module.
 ## Dashboard
 
 The dashboard provides students with quick access to profile, course, and settings functionality.
+
+void setNotifications(UserSettings& settings, bool enabled) {
+    settings.notificationsEnabled = enabled;
+}
