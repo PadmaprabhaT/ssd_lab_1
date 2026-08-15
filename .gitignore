@@ -1,0 +1,15 @@
+# Build files
+build/
+bin/
+
+# IDE files
+.vscode/
+.idea/
+
+# Compiled files
+*.exe
+*.o
+
+# OS files
+.DS_Store
+Thumbs.db
