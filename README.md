@@ -83,3 +83,11 @@ The dashboard provides students with quick access to profile, course, and settin
 ## Courses
 
 The course module will provide students with access to their enrolled courses.
+
+## Features
+
+- Secure student authentication
+- Student profile management
+- Interactive student dashboard
+- Configurable student settings
+- Course enrollment tracking
